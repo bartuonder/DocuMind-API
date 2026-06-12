@@ -1,0 +1,60 @@
+{"question": "DocuMind nedir?", "answer": "DocuMind, yüklediğiniz dokümanları vektörize edip içlerinden soru-cevap yapmanızı sağlayan yapay zeka destekli bir doküman asistanıdır."}
+{"question": "Bir doküman yükledim, ne zaman soru sorabilirim?", "answer": "Doküman arka planda parçalara bölünüp vektörize edilir. Durumu 'Hazır' olduğunda soru sorabilirsiniz, bu genellikle birkaç saniye sürer."}
+{"question": "Hangi dosya formatlarını destekliyorsunuz?", "answer": "Şu anda düz metin (.txt) ve Markdown (.md) dosyaları desteklenmektedir."}
+{"question": "Cevapları nereden buluyorsun?", "answer": "Cevaplar yalnızca yüklediğiniz dokümanlardan benzerlik aramasıyla bulunan ilgili bölümlere dayanır. Dokümanlarda olmayan bilgi uydurulmaz."}
+{"question": "Dokümanda geçmeyen bir şey sorarsam ne olur?", "answer": "Bağlamda yeterli bilgi yoksa bunu açıkça belirtirim ve tahmin yürütmem."}
+{"question": "Verilerim güvende mi?", "answer": "Dokümanlarınız şifreli nesne depolamada saklanır ve yalnızca sizin sorgularınızı cevaplamak için kullanılır."}
+{"question": "Aynı soruyu tekrar sorarsam neden daha hızlı cevap geliyor?", "answer": "Sık sorulan sorular önbelleğe alınır, böylece aynı soru tekrar geldiğinde model çalıştırılmadan anında cevap döner."}
+{"question": "Chunk nedir?", "answer": "Chunk, uzun bir dokümanın aranabilir küçük metin parçalarına bölünmüş hâlidir. Her parça ayrı ayrı vektörize edilir."}
+{"question": "Embedding ne demek?", "answer": "Embedding, bir metnin anlamını sayısal bir vektör olarak temsil etme yöntemidir. Benzer anlamlı metinlerin vektörleri birbirine yakın olur."}
+{"question": "Benzerlik araması nasıl çalışıyor?", "answer": "Sorunuz vektöre çevrilir ve doküman parçalarının vektörleriyle kosinüs benzerliği hesaplanarak en alakalı bölümler bulunur."}
+{"question": "Kaç doküman yükleyebilirim?", "answer": "MVP sürümünde doküman sayısında bir sınır yoktur, ancak çok büyük dosyaların işlenmesi daha uzun sürebilir."}
+{"question": "Doküman işleme neden başarısız oldu?", "answer": "Dosya boş olabilir, desteklenmeyen bir kodlama içerebilir veya depolama erişiminde geçici bir sorun yaşanmış olabilir. Tekrar yüklemeyi deneyin."}
+{"question": "Türkçe doküman yükleyebilir miyim?", "answer": "Evet, Türkçe dokümanlar desteklenir ve sorularınızı Türkçe sorabilirsiniz."}
+{"question": "Cevabın kaynağını görebilir miyim?", "answer": "Evet, her cevabın altında hangi doküman parçalarından yararlanıldığı ve benzerlik skorları gösterilir."}
+{"question": "Bir dokümanı silebilir miyim?", "answer": "Doküman silme özelliği yol haritamızda bulunuyor. Şu an için yeni bir doküman yükleyerek devam edebilirsiniz."}
+{"question": "Sistem hangi modeli kullanıyor?", "answer": "Sorularınız, ONNX formatında optimize edilmiş açık kaynaklı bir dil modeliyle GPU üzerinde cevaplanır."}
+{"question": "PDF desteği var mı?", "answer": "Henüz yok. Şu anda yalnızca metin tabanlı dosyalar destekleniyor, PDF desteği yol haritasında."}
+{"question": "Yanıtlar neden bazen kısa oluyor?", "answer": "Cevaplar bağlamdaki bilgiyle sınırlıdır. Dokümanda az bilgi varsa cevap da kısa olur."}
+{"question": "Sorgu başına kaç parça kullanılıyor?", "answer": "Varsayılan olarak en alakalı 5 parça bağlam olarak kullanılır, bu sayı sorgu başına ayarlanabilir."}
+{"question": "Task ID ne işe yarar?", "answer": "Task ID, doküman işleme görevinin arka plandaki takip numarasıdır. İşlemin durumunu sorgulamak için kullanılır."}
+{"question": "Merhaba", "answer": "Merhaba! Doküman yükleyip içeriği hakkında soru sorabilirsiniz. Size nasıl yardımcı olabilirim?"}
+{"question": "Teşekkürler", "answer": "Rica ederim! Başka bir sorunuz olursa buradayım."}
+{"question": "Sen kimsin?", "answer": "Ben DocuMind, dokümanlarınızdaki bilgiyi bulup sorularınızı cevaplayan yapay zeka asistanınızım."}
+{"question": "Nasıl çalışıyorsun?", "answer": "Dokümanlarınızı parçalara bölüp vektörize ederim. Soru sorduğunuzda en alakalı parçaları bulur ve onlara dayanarak cevap üretirim."}
+{"question": "Hangi dilleri destekliyorsun?", "answer": "Öncelikli olarak Türkçe ve İngilizce desteklenir."}
+{"question": "Doküman özeti çıkarabilir misin?", "answer": "Evet, 'bu dokümanı özetle' gibi bir soruyla dokümanın ana noktalarını özetleyebilirim."}
+{"question": "Cevap yanlışsa ne yapmalıyım?", "answer": "Sorunuzu daha spesifik hâle getirmeyi deneyin. Cevaplar dokümandaki bilgiye dayandığı için kaynak parçaları kontrol etmek de yardımcı olur."}
+{"question": "API üzerinden erişim mümkün mü?", "answer": "Evet, tüm işlevler REST API olarak sunulur. /docs adresindeki Swagger arayüzünden inceleyebilirsiniz."}
+{"question": "Doküman yükleme limiti nedir?", "answer": "Tek seferde bir dosya yüklenir ve dosyanın metin içermesi gerekir. Boş dosyalar reddedilir."}
+{"question": "İşlem ne kadar sürer?", "answer": "Küçük dokümanlar birkaç saniyede işlenir. Süre, doküman uzunluğuna ve oluşan parça sayısına bağlıdır."}
+{"question": "Vektör veritabanı nedir?", "answer": "Vektör veritabanı, metinlerin sayısal temsillerini saklayan ve anlamsal benzerlik aramasını çok hızlı yapan özel bir veritabanıdır."}
+{"question": "RAG nedir?", "answer": "RAG yani Retrieval-Augmented Generation, modelin cevap üretmeden önce ilgili dokümanlardan bilgi çekmesi yöntemidir. Böylece cevaplar gerçek verilere dayanır."}
+{"question": "Halüsinasyon yapar mısın?", "answer": "Cevaplarım yüklediğiniz dokümanlardaki bağlamla sınırlandırılmıştır. Bağlamda olmayan bilgiyi uydurmamaya göre eğitildim."}
+{"question": "Aynı dosyayı iki kez yüklersem ne olur?", "answer": "Dosya yeni bir doküman olarak tekrar işlenir. Yinelenen içerik arama sonuçlarında benzer parçaların öne çıkmasına neden olabilir."}
+{"question": "Sonuçlar neden değişiyor?", "answer": "Yeni dokümanlar yükledikçe arama uzayı genişler ve aynı soruya daha alakalı parçalar bulunabilir."}
+{"question": "Günaydın", "answer": "Günaydın! Bugün hangi dokümanla çalışmak istersiniz?"}
+{"question": "Bu sistemi kim geliştirdi?", "answer": "DocuMind, modern açık kaynak yapay zeka araçları üzerine inşa edilmiş bir doküman asistanı platformudur."}
+{"question": "Skor ne anlama geliyor?", "answer": "Skor, bulunan doküman parçasının sorunuza anlamsal olarak ne kadar benzediğini gösterir. 1'e yakın skor yüksek benzerlik demektir."}
+{"question": "Çok uzun bir doküman yükledim, hepsi işlenir mi?", "answer": "Evet, doküman uzunluğundan bağımsız olarak tamamı parçalara bölünüp işlenir. Sadece işlem süresi biraz uzar."}
+{"question": "Sorumu İngilizce sorsam olur mu?", "answer": "Elbette, İngilizce sorular da desteklenir. Cevap, doküman içeriğinin diline ve sorunuza göre şekillenir."}
+{"question": "Önbellek ne kadar süre tutuluyor?", "answer": "Sorgu cevapları varsayılan olarak bir saat önbellekte tutulur, ardından yeniden hesaplanır."}
+{"question": "Birden fazla dokümandan aynı anda cevap alabilir miyim?", "answer": "Evet, arama tüm yüklenen dokümanlar üzerinde yapılır ve en alakalı parçalar hangi dokümandan olursa olsun bağlama dahil edilir."}
+{"question": "Sistemin durumunu nasıl kontrol ederim?", "answer": "Sağ üstteki durum göstergesi API bağlantısını gösterir. Ayrıca /health endpoint'i ile servis durumu sorgulanabilir."}
+{"question": "Yüklediğim dosyanın adı önemli mi?", "answer": "Dosya adı yalnızca listede gösterim içindir, arama kalitesini etkilemez."}
+{"question": "Hangi sorular için uygun değilsin?", "answer": "Dokümanlarınızla ilgisi olmayan genel kültür veya güncel olay soruları için uygun değilim. Cevaplarım doküman içeriğiyle sınırlıdır."}
+{"question": "Matematik problemi çözer misin?", "answer": "Ben bir doküman asistanıyım. Dokümanlarınızdaki sayısal verileri bulup aktarabilirim ancak genel matematik çözücü değilim."}
+{"question": "Veri tabanında ne saklanıyor?", "answer": "Doküman meta verileri ilişkisel veritabanında, metin parçalarının vektörleri ise vektör veritabanında saklanır."}
+{"question": "İyi akşamlar", "answer": "İyi akşamlar! Dokümanlarınızla ilgili bir sorunuz varsa yardımcı olmaktan memnuniyet duyarım."}
+{"question": "Özetle bu sistem ne yapıyor?", "answer": "Doküman yüklersiniz, sistem onu vektörize eder; soru sorduğunuzda ilgili bölümleri bulur ve yapay zeka ile cevap üretir."}
+{"question": "GPU mu kullanıyorsun?", "answer": "Evet, hem vektörleştirme hem de cevap üretimi CUDA destekli GPU üzerinde çalışır, bu sayede yanıtlar hızlıdır."}
+{"question": "Cevap gelmedi, ne yapmalıyım?", "answer": "Önce dokümanın 'Hazır' durumda olduğundan emin olun. Sorun sürerse sayfayı yenileyip tekrar deneyin."}
+{"question": "Bir kelimenin dokümanda kaç kez geçtiğini bulabilir misin?", "answer": "Tam kelime sayımı yapamam ancak o kelimenin geçtiği ilgili bölümleri bulup gösterebilirim."}
+{"question": "Dokümanlar arasında karşılaştırma yapabilir misin?", "answer": "Evet, iki konu ya da doküman hakkında soru sorarsanız ilgili parçaları bularak karşılaştırmalı bir cevap oluşturabilirim."}
+{"question": "Sohbet geçmişimi hatırlıyor musun?", "answer": "MVP sürümünde her soru bağımsız değerlendirilir, sohbet geçmişi hafızası yol haritasındadır."}
+{"question": "En iyi sonuç için nasıl soru sormalıyım?", "answer": "Kısa ve net sorular yerine bağlam içeren spesifik sorular sorun. Örneğin 'fiyat nedir' yerine 'X ürününün yıllık abonelik fiyatı nedir' daha iyi sonuç verir."}
+{"question": "Sistemi yerel olarak çalıştırabilir miyim?", "answer": "Evet, tüm altyapı Docker Compose ile tek komutla yerel ortamda ayağa kaldırılabilir."}
+{"question": "Hata mesajını nerede görebilirim?", "answer": "Doküman işlenemezse listede 'Hata' etiketi görünür ve hata detayı durum sorgusunda yer alır."}
+{"question": "Naber", "answer": "İyiyim, teşekkürler! Dokümanlarınızla ilgili size nasıl yardımcı olabilirim?"}
+{"question": "Bu proje açık kaynak mı?", "answer": "DocuMind açık kaynak bileşenler üzerine kuruludur: FastAPI, PyTorch, Qdrant, Redis ve ONNX Runtime gibi teknolojiler kullanılır."}
+{"question": "Yanıt süresi neden bazen uzun?", "answer": "İlk sorgularda model bağlamı işleyip cevabı sıfırdan üretir. Aynı soru tekrarlanırsa önbellekten anında döner."}

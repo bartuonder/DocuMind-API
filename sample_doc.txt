@@ -1,0 +1,9 @@
+DocuMind Kurumsal Abonelik Sozlesmesi
+
+DocuMind platformunun kurumsal plani yillik 4800 dolar olarak fiyatlandirilmistir. Bu plana sinirsiz dokuman yukleme, oncelikli GPU inference kuyrugu ve 7/24 teknik destek dahildir.
+
+Kurumsal musteriler icin veri saklama suresi 5 yildir. Tum dokumanlar AES-256 ile sifrelenerek saklanir ve yalnizca musterinin kendi sorgulari icin kullanilir.
+
+Destek talepleri icin yanit suresi en fazla 4 saattir. Kritik kesintilerde bu sure 30 dakikaya iner.
+
+Sozlesme iptali durumunda, musteri verileri 30 gun icinde kalici olarak silinir ve silme islemi yazili olarak teyit edilir.

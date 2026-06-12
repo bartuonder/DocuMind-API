@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DocuMind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<div class="bg-mesh">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+    </div>
+    <span class="brand-name">DocuMind</span>
+  </div>
+  <div class="status-pill" id="apiStatus">
+    <span class="pulse-dot"></span>
+    <span id="apiStatusText">Bağlanıyor...</span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="hero">
+    <h1 class="hero-title">Dokümanlarınla <span class="gradient-text">konuş</span></h1>
+    <p class="hero-sub">Dosyanı yükle, yapay zeka vektörize etsin, sorularını anında cevaplasın.</p>
+  </section>
+
+  <div class="grid">
+    <div class="panel panel-left">
+      <div class="card upload-card" id="dropZone">
+        <input type="file" id="fileInput" accept=".txt,.md" hidden />
+        <div class="upload-inner" id="uploadInner">
+          <div class="upload-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <p class="upload-title">Dokümanı buraya bırak</p>
+          <p class="upload-hint">veya <span class="link" id="browseLink">dosya seç</span> &middot; .txt, .md</p>
+        </div>
+        <div class="upload-progress" id="uploadProgress" hidden>
+          <div class="spinner"></div>
+          <p id="uploadProgressText">Yükleniyor...</p>
+        </div>
+      </div>
+
+      <div class="card docs-card">
+        <div class="card-header">
+          <h2>Dokümanlar</h2>
+          <span class="badge" id="docCount">0</span>
+        </div>
+        <ul class="doc-list" id="docList">
+          <li class="doc-empty" id="docEmpty">Henüz doküman yüklenmedi</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel panel-right">
+      <div class="card chat-card">
+        <div class="chat-messages" id="chatMessages">
+          <div class="message bot">
+            <div class="avatar bot-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="bubble">Merhaba! Soldan bir doküman yükle, işlenince istediğini sorabilirsin.</div>
+          </div>
+        </div>
+        <form class="chat-input-row" id="chatForm">
+          <input type="text" id="chatInput" placeholder="Dokümanlar hakkında bir soru sor..." autocomplete="off" minlength="3" required />
+          <button type="submit" class="send-btn" id="sendBtn" aria-label="Gönder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="toast-stack" id="toastStack"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

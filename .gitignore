@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+artifacts/
+mlruns/
+mlflow.db
+models/
+*.onnx
+*.onnx.data
+.pytest_cache/
+.idea/
+.vscode/
+dist/
+build/
+*.egg-info/
